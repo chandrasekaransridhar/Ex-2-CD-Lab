@@ -32,6 +32,9 @@
 7.	Compile that file with C compiler and verify the output.
 
 # INPUT
+```a=b+c*e```
 # OUTPUT
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/4c8941a0-e6b9-476b-86c3-77f3f50e98ae" />
+
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
