@@ -34,7 +34,8 @@
 # INPUT
 ```a=b+c*e```
 # OUTPUT
-<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/4c8941a0-e6b9-476b-86c3-77f3f50e98ae" />
+<img width="1917" height="1013" alt="image" src="https://github.com/user-attachments/assets/6e19fe4b-d481-4564-9f61-2cbde9711d41" />
+
 
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
